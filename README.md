@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @shaiur
-- 👀 I’m interested in QA Automation
-- 🌱 I’m currently learning everything
+- 👀 I’m interested in managing QA groups
+- 🌱 I’m currently learning everything using AI
 - 💞️ I’m looking to collaborate on QA
 - 📫 How to reach me https://www.linkedin.com/in/shaiurman/
 
